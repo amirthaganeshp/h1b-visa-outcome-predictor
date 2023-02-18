@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>H-1B Visa Outcome Predictor | ISYE 7406 Showcase</title>
+  <meta name="description" content="Leak-free 5-fold Stratified CV benchmarks, ROC curves, confusion matrices, and interactive H-1B petition explorer on 20,652 FY2019 DOL filings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    try {
+      var saved = localStorage.getItem('theme');
+      if (saved) document.documentElement.setAttribute('data-theme', saved);
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <div class="brand-group">
+        <a class="back-link" href="https://amirthaganeshp.github.io/">← Portfolio</a>
+        <span class="sep">/</span>
+        <span class="brand-title">H-1B Visa Outcome Predictor</span>
+      </div>
+      <div class="top-actions">
+        <a class="btn-outline" href="https://github.com/amirthaganeshp/h1b-visa-outcome-predictor" target="_blank" rel="noopener">GitHub Repo →</a>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle theme">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">Georgia Tech ISYE 7406 Refactored · Leak-Free Stratified K-Fold Pipeline</p>
+      <h1>H-1B Visa Outcome Predictor</h1>
+      <p class="lead">
+        Refactored ML benchmark on <strong>20,652 FY2019 US Department of Labor H-1B disclosure filings</strong> (`75%` Certified / `25%` Denied) with strictly per-fold mode imputation and scaling inside `scikit-learn` pipelines.
+      </p>
+      <div id="kpiGrid" class="kpi-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head">
+        <h2>5-Fold Stratified Cross-Validation Benchmarks</h2>
+        <p>Select any classifier to inspect its out-of-fold ROC curve and 2×2 confusion matrix.</p>
+      </div>
+      <div id="benchmarkGrid" class="bench-grid"></div>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Out-of-Fold ROC Curves</h2>
+          <p>Comparing all four classifiers across false-positive and true-positive thresholds.</p>
+        </div>
+        <div id="rocChart" class="chart-wrap"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <h2 id="cmTitle">2×2 Confusion Matrix</h2>
+          <p id="cmSubtitle">Out-of-fold predictions at threshold 0.50.</p>
+        </div>
+        <div id="confusionBox" class="cm-wrap"></div>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Random Forest Feature Importances</h2>
+          <p>Relative predictive contribution across the 12 engineered H-1B disclosure features.</p>
+        </div>
+        <div id="importanceBars" class="bars-list"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Interactive Petition Outcome Explorer</h2>
+          <p>Scored live in your browser using the exported Logistic Regression pipeline weights.</p>
+        </div>
+        <div class="sim-grid">
+          <label class="ctrl-box">
+            <span class="ctrl-top"><span>Annual Wage Tier</span></span>
+            <select id="simWage">
+              <option value="2" selected>&gt; $85k</option>
+              <option value="1">$75k – $85k</option>
+              <option value="0">&le; $75k</option>
+            </select>
+          </label>
+          <label class="ctrl-box">
+            <span class="ctrl-top"><span>Occupation Group (SOC)</span></span>
+            <select id="simSoc">
+              <option value="15" selected>Computer &amp; Math (15)</option>
+              <option value="17">Architecture &amp; Eng (17)</option>
+              <option value="13">Business &amp; Financial (13)</option>
+              <option value="11">Management (11)</option>
+              <option value="29">Healthcare (29)</option>
+              <option value="25">Education (25)</option>
+            </select>
+          </label>
+          <label class="ctrl-box">
+            <span class="ctrl-top"><span>US Employer Region</span></span>
+            <select id="simRegion">
+              <option value="1" selected>Northeast</option>
+              <option value="2">Midwest</option>
+              <option value="3">South</option>
+              <option value="4">West</option>
+            </select>
+          </label>
+          <label class="ctrl-box">
+            <span class="ctrl-top"><span>Missing Fields (`NumOfNaN`)</span><strong id="simNanVal">5</strong></span>
+            <input id="simNan" type="range" min="0" max="20" step="1" value="5">
+          </label>
+          <label class="ctrl-box">
+            <span class="ctrl-top"><span>Employment Duration (Years)</span><strong id="simLenVal">3</strong></span>
+            <input id="simLen" type="range" min="0" max="4" step="1" value="3">
+          </label>
+          <div class="ctrl-box flags-box">
+            <label><input id="simFullTime" type="checkbox" checked> Full-Time Position</label>
+            <label><input id="simAgent" type="checkbox" checked> Attorney / Agent Represented</label>
+            <label><input id="simFortune" type="checkbox"> Fortune 500 Employer</label>
+            <label><input id="simDependent" type="checkbox"> H-1B Dependent Employer</label>
+            <label><input id="simViolator" type="checkbox"> Willful Violator Flag</label>
+          </div>
+        </div>
+        <div id="simResult" class="sim-result" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section two-col">
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Certification Rate by Wage &amp; Compliance</h2>
+          <p>Empirical certification shares across FY2019 segments.</p>
+        </div>
+        <div id="segmentBars" class="bars-list"></div>
+      </div>
+
+      <div class="panel">
+        <div class="sec-head">
+          <h2>Certification Rate by Occupation (Top SOC Groups)</h2>
+          <p>Filing volume and certification share by 2-digit SOC group.</p>
+        </div>
+        <div id="socBars" class="bars-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span>Built from <a href="https://github.com/amirthaganeshp/h1b-visa-outcome-predictor" target="_blank" rel="noopener">h1b-visa-outcome-predictor</a> · Amirtha Ganesh Pugazhendhi</span>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

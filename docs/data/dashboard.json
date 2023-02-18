@@ -1,0 +1,1001 @@
+{
+  "cv_splits": 5,
+  "summary": {
+    "total_filings": 20652,
+    "certified_count": 15489,
+    "denied_count": 5163,
+    "certification_rate": 0.75,
+    "missing_cells": 45,
+    "by_wage_tier": [
+      {
+        "code": 2,
+        "label": "> $85k",
+        "total": 12946,
+        "certified": 10162,
+        "denied": 2784,
+        "certification_rate": 0.785
+      },
+      {
+        "code": 0,
+        "label": "<= $75k",
+        "total": 4801,
+        "certified": 3009,
+        "denied": 1792,
+        "certification_rate": 0.6267
+      },
+      {
+        "code": 1,
+        "label": "$75k - $85k",
+        "total": 2905,
+        "certified": 2318,
+        "denied": 587,
+        "certification_rate": 0.7979
+      }
+    ],
+    "by_region": [
+      {
+        "code": 1,
+        "label": "Northeast",
+        "total": 6417,
+        "certified": 4968,
+        "denied": 1449,
+        "certification_rate": 0.7742
+      },
+      {
+        "code": 3,
+        "label": "South",
+        "total": 6029,
+        "certified": 4542,
+        "denied": 1487,
+        "certification_rate": 0.7534
+      },
+      {
+        "code": 2,
+        "label": "Midwest",
+        "total": 5085,
+        "certified": 3669,
+        "denied": 1416,
+        "certification_rate": 0.7215
+      },
+      {
+        "code": 4,
+        "label": "West",
+        "total": 3068,
+        "certified": 2293,
+        "denied": 775,
+        "certification_rate": 0.7474
+      },
+      {
+        "code": 5,
+        "label": "Territories / Other",
+        "total": 53,
+        "certified": 17,
+        "denied": 36,
+        "certification_rate": 0.3208
+      }
+    ],
+    "by_quarter": [
+      {
+        "code": 2,
+        "label": "Q3 (Spring Peak)",
+        "total": 10647,
+        "certified": 7967,
+        "denied": 2680,
+        "certification_rate": 0.7483
+      },
+      {
+        "code": 3,
+        "label": "Q4 (Summer)",
+        "total": 3437,
+        "certified": 2829,
+        "denied": 608,
+        "certification_rate": 0.8231
+      },
+      {
+        "code": 1,
+        "label": "Q2 (Winter)",
+        "total": 3398,
+        "certified": 2296,
+        "denied": 1102,
+        "certification_rate": 0.6757
+      },
+      {
+        "code": 0,
+        "label": "Q1 (Fall)",
+        "total": 3170,
+        "certified": 2397,
+        "denied": 773,
+        "certification_rate": 0.7562
+      }
+    ],
+    "by_soc": [
+      {
+        "code": 15,
+        "label": "Computer & Math (15)",
+        "total": 13382,
+        "certified": 10919,
+        "denied": 2463,
+        "certification_rate": 0.8159
+      },
+      {
+        "code": 17,
+        "label": "Architecture & Eng (17)",
+        "total": 1824,
+        "certified": 1263,
+        "denied": 561,
+        "certification_rate": 0.6924
+      },
+      {
+        "code": 13,
+        "label": "Business & Financial (13)",
+        "total": 1750,
+        "certified": 1119,
+        "denied": 631,
+        "certification_rate": 0.6394
+      },
+      {
+        "code": 11,
+        "label": "Management (11)",
+        "total": 848,
+        "certified": 526,
+        "denied": 322,
+        "certification_rate": 0.6203
+      },
+      {
+        "code": 29,
+        "label": "Healthcare Practitioners (29)",
+        "total": 792,
+        "certified": 434,
+        "denied": 358,
+        "certification_rate": 0.548
+      },
+      {
+        "code": 19,
+        "label": "Life & Social Sci (19)",
+        "total": 733,
+        "certified": 532,
+        "denied": 201,
+        "certification_rate": 0.7258
+      },
+      {
+        "code": 25,
+        "label": "Education & Library (25)",
+        "total": 579,
+        "certified": 360,
+        "denied": 219,
+        "certification_rate": 0.6218
+      },
+      {
+        "code": 27,
+        "label": "Arts, Design & Media (27)",
+        "total": 317,
+        "certified": 169,
+        "denied": 148,
+        "certification_rate": 0.5331
+      }
+    ],
+    "by_fortune": [
+      {
+        "code": 0,
+        "label": "Non-Fortune 500",
+        "total": 19182,
+        "certified": 14210,
+        "denied": 4972,
+        "certification_rate": 0.7408
+      },
+      {
+        "code": 1,
+        "label": "Fortune 500",
+        "total": 1470,
+        "certified": 1279,
+        "denied": 191,
+        "certification_rate": 0.8701
+      }
+    ],
+    "by_h1b_dependent": [
+      {
+        "code": 0,
+        "label": "Non-Dependent",
+        "total": 14004,
+        "certified": 9673,
+        "denied": 4331,
+        "certification_rate": 0.6907
+      },
+      {
+        "code": 1,
+        "label": "H-1B Dependent",
+        "total": 6628,
+        "certified": 5816,
+        "denied": 812,
+        "certification_rate": 0.8775
+      }
+    ],
+    "by_agent": [
+      {
+        "code": 1,
+        "label": "Agent Represented",
+        "total": 14443,
+        "certified": 10805,
+        "denied": 3638,
+        "certification_rate": 0.7481
+      },
+      {
+        "code": 0,
+        "label": "No Agent",
+        "total": 6204,
+        "certified": 4684,
+        "denied": 1520,
+        "certification_rate": 0.755
+      }
+    ]
+  },
+  "benchmarks": [
+    {
+      "model": "HistGradientBoostingClassifier",
+      "roc_auc": 0.7923,
+      "pr_auc": 0.9109,
+      "f1": 0.8741,
+      "accuracy": 0.7958,
+      "precision": 0.8126,
+      "recall": 0.9457,
+      "confusion_matrix": [
+        [
+          1786,
+          3377
+        ],
+        [
+          841,
+          14648
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0031,
+          "tpr": 0.0469
+        },
+        {
+          "fpr": 0.0087,
+          "tpr": 0.115
+        },
+        {
+          "fpr": 0.0157,
+          "tpr": 0.1655
+        },
+        {
+          "fpr": 0.0223,
+          "tpr": 0.2032
+        },
+        {
+          "fpr": 0.031,
+          "tpr": 0.2485
+        },
+        {
+          "fpr": 0.0401,
+          "tpr": 0.2819
+        },
+        {
+          "fpr": 0.0484,
+          "tpr": 0.3142
+        },
+        {
+          "fpr": 0.0614,
+          "tpr": 0.3445
+        },
+        {
+          "fpr": 0.0761,
+          "tpr": 0.3713
+        },
+        {
+          "fpr": 0.0936,
+          "tpr": 0.4052
+        },
+        {
+          "fpr": 0.1137,
+          "tpr": 0.4421
+        },
+        {
+          "fpr": 0.1387,
+          "tpr": 0.4894
+        },
+        {
+          "fpr": 0.1701,
+          "tpr": 0.5448
+        },
+        {
+          "fpr": 0.1873,
+          "tpr": 0.581
+        },
+        {
+          "fpr": 0.2074,
+          "tpr": 0.6139
+        },
+        {
+          "fpr": 0.2264,
+          "tpr": 0.6496
+        },
+        {
+          "fpr": 0.2394,
+          "tpr": 0.6725
+        },
+        {
+          "fpr": 0.2595,
+          "tpr": 0.6971
+        },
+        {
+          "fpr": 0.2836,
+          "tpr": 0.7204
+        },
+        {
+          "fpr": 0.3101,
+          "tpr": 0.7461
+        },
+        {
+          "fpr": 0.3382,
+          "tpr": 0.7716
+        },
+        {
+          "fpr": 0.3655,
+          "tpr": 0.7931
+        },
+        {
+          "fpr": 0.3885,
+          "tpr": 0.8144
+        },
+        {
+          "fpr": 0.4126,
+          "tpr": 0.8321
+        },
+        {
+          "fpr": 0.4414,
+          "tpr": 0.8507
+        },
+        {
+          "fpr": 0.4683,
+          "tpr": 0.8668
+        },
+        {
+          "fpr": 0.5036,
+          "tpr": 0.8851
+        },
+        {
+          "fpr": 0.5324,
+          "tpr": 0.8991
+        },
+        {
+          "fpr": 0.5646,
+          "tpr": 0.9116
+        },
+        {
+          "fpr": 0.5964,
+          "tpr": 0.9248
+        },
+        {
+          "fpr": 0.6244,
+          "tpr": 0.9364
+        },
+        {
+          "fpr": 0.6599,
+          "tpr": 0.9478
+        },
+        {
+          "fpr": 0.6913,
+          "tpr": 0.9586
+        },
+        {
+          "fpr": 0.7285,
+          "tpr": 0.9682
+        },
+        {
+          "fpr": 0.7666,
+          "tpr": 0.9761
+        },
+        {
+          "fpr": 0.8046,
+          "tpr": 0.9843
+        },
+        {
+          "fpr": 0.8478,
+          "tpr": 0.9914
+        },
+        {
+          "fpr": 0.9113,
+          "tpr": 0.9965
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    },
+    {
+      "model": "RandomForestClassifier",
+      "roc_auc": 0.7908,
+      "pr_auc": 0.9091,
+      "f1": 0.8726,
+      "accuracy": 0.7959,
+      "precision": 0.8203,
+      "recall": 0.932,
+      "confusion_matrix": [
+        [
+          2001,
+          3162
+        ],
+        [
+          1054,
+          14435
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0035,
+          "tpr": 0.0534
+        },
+        {
+          "fpr": 0.0093,
+          "tpr": 0.1007
+        },
+        {
+          "fpr": 0.0159,
+          "tpr": 0.1546
+        },
+        {
+          "fpr": 0.0254,
+          "tpr": 0.1954
+        },
+        {
+          "fpr": 0.0353,
+          "tpr": 0.2384
+        },
+        {
+          "fpr": 0.0434,
+          "tpr": 0.2756
+        },
+        {
+          "fpr": 0.054,
+          "tpr": 0.3087
+        },
+        {
+          "fpr": 0.0682,
+          "tpr": 0.3488
+        },
+        {
+          "fpr": 0.0874,
+          "tpr": 0.387
+        },
+        {
+          "fpr": 0.1025,
+          "tpr": 0.4228
+        },
+        {
+          "fpr": 0.1259,
+          "tpr": 0.4614
+        },
+        {
+          "fpr": 0.1457,
+          "tpr": 0.5045
+        },
+        {
+          "fpr": 0.167,
+          "tpr": 0.5475
+        },
+        {
+          "fpr": 0.1871,
+          "tpr": 0.585
+        },
+        {
+          "fpr": 0.2078,
+          "tpr": 0.6208
+        },
+        {
+          "fpr": 0.2295,
+          "tpr": 0.651
+        },
+        {
+          "fpr": 0.2468,
+          "tpr": 0.6784
+        },
+        {
+          "fpr": 0.269,
+          "tpr": 0.7022
+        },
+        {
+          "fpr": 0.2905,
+          "tpr": 0.7266
+        },
+        {
+          "fpr": 0.3142,
+          "tpr": 0.7473
+        },
+        {
+          "fpr": 0.3357,
+          "tpr": 0.7676
+        },
+        {
+          "fpr": 0.3583,
+          "tpr": 0.7913
+        },
+        {
+          "fpr": 0.3866,
+          "tpr": 0.8113
+        },
+        {
+          "fpr": 0.4151,
+          "tpr": 0.8353
+        },
+        {
+          "fpr": 0.4432,
+          "tpr": 0.8523
+        },
+        {
+          "fpr": 0.471,
+          "tpr": 0.8671
+        },
+        {
+          "fpr": 0.4989,
+          "tpr": 0.8822
+        },
+        {
+          "fpr": 0.5293,
+          "tpr": 0.8972
+        },
+        {
+          "fpr": 0.5578,
+          "tpr": 0.9131
+        },
+        {
+          "fpr": 0.5884,
+          "tpr": 0.9237
+        },
+        {
+          "fpr": 0.6227,
+          "tpr": 0.9355
+        },
+        {
+          "fpr": 0.658,
+          "tpr": 0.9462
+        },
+        {
+          "fpr": 0.6903,
+          "tpr": 0.956
+        },
+        {
+          "fpr": 0.7279,
+          "tpr": 0.9675
+        },
+        {
+          "fpr": 0.7649,
+          "tpr": 0.9764
+        },
+        {
+          "fpr": 0.811,
+          "tpr": 0.9842
+        },
+        {
+          "fpr": 0.8574,
+          "tpr": 0.9908
+        },
+        {
+          "fpr": 0.9148,
+          "tpr": 0.9964
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    },
+    {
+      "model": "LogisticRegression",
+      "roc_auc": 0.7284,
+      "pr_auc": 0.8733,
+      "f1": 0.8577,
+      "accuracy": 0.7609,
+      "precision": 0.7746,
+      "recall": 0.9609,
+      "confusion_matrix": [
+        [
+          831,
+          4332
+        ],
+        [
+          606,
+          14883
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0141,
+          "tpr": 0.05
+        },
+        {
+          "fpr": 0.0238,
+          "tpr": 0.1001
+        },
+        {
+          "fpr": 0.0343,
+          "tpr": 0.1441
+        },
+        {
+          "fpr": 0.0525,
+          "tpr": 0.1929
+        },
+        {
+          "fpr": 0.0639,
+          "tpr": 0.2267
+        },
+        {
+          "fpr": 0.0736,
+          "tpr": 0.2587
+        },
+        {
+          "fpr": 0.0926,
+          "tpr": 0.3001
+        },
+        {
+          "fpr": 0.1044,
+          "tpr": 0.3277
+        },
+        {
+          "fpr": 0.1181,
+          "tpr": 0.3672
+        },
+        {
+          "fpr": 0.1311,
+          "tpr": 0.3917
+        },
+        {
+          "fpr": 0.148,
+          "tpr": 0.4151
+        },
+        {
+          "fpr": 0.1749,
+          "tpr": 0.4559
+        },
+        {
+          "fpr": 0.1906,
+          "tpr": 0.4781
+        },
+        {
+          "fpr": 0.2247,
+          "tpr": 0.5404
+        },
+        {
+          "fpr": 0.2504,
+          "tpr": 0.5785
+        },
+        {
+          "fpr": 0.2688,
+          "tpr": 0.6022
+        },
+        {
+          "fpr": 0.2977,
+          "tpr": 0.6432
+        },
+        {
+          "fpr": 0.3347,
+          "tpr": 0.6817
+        },
+        {
+          "fpr": 0.3568,
+          "tpr": 0.71
+        },
+        {
+          "fpr": 0.3759,
+          "tpr": 0.7292
+        },
+        {
+          "fpr": 0.4075,
+          "tpr": 0.7511
+        },
+        {
+          "fpr": 0.4478,
+          "tpr": 0.7763
+        },
+        {
+          "fpr": 0.4747,
+          "tpr": 0.7979
+        },
+        {
+          "fpr": 0.4987,
+          "tpr": 0.8158
+        },
+        {
+          "fpr": 0.5278,
+          "tpr": 0.8307
+        },
+        {
+          "fpr": 0.563,
+          "tpr": 0.8496
+        },
+        {
+          "fpr": 0.5876,
+          "tpr": 0.8689
+        },
+        {
+          "fpr": 0.6163,
+          "tpr": 0.8832
+        },
+        {
+          "fpr": 0.6452,
+          "tpr": 0.8953
+        },
+        {
+          "fpr": 0.6777,
+          "tpr": 0.9112
+        },
+        {
+          "fpr": 0.707,
+          "tpr": 0.9238
+        },
+        {
+          "fpr": 0.7381,
+          "tpr": 0.9349
+        },
+        {
+          "fpr": 0.7744,
+          "tpr": 0.9451
+        },
+        {
+          "fpr": 0.8112,
+          "tpr": 0.955
+        },
+        {
+          "fpr": 0.8493,
+          "tpr": 0.9633
+        },
+        {
+          "fpr": 0.8884,
+          "tpr": 0.9724
+        },
+        {
+          "fpr": 0.9221,
+          "tpr": 0.9808
+        },
+        {
+          "fpr": 0.9568,
+          "tpr": 0.9904
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    },
+    {
+      "model": "KNeighborsClassifier",
+      "roc_auc": 0.6937,
+      "pr_auc": 0.8645,
+      "f1": 0.7995,
+      "accuracy": 0.7021,
+      "precision": 0.8071,
+      "recall": 0.792,
+      "confusion_matrix": [
+        [
+          2232,
+          2931
+        ],
+        [
+          3222,
+          12267
+        ]
+      ],
+      "roc_curve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.0151,
+          "tpr": 0.1234
+        },
+        {
+          "fpr": 0.0581,
+          "tpr": 0.2463
+        },
+        {
+          "fpr": 0.1096,
+          "tpr": 0.3628
+        },
+        {
+          "fpr": 0.1772,
+          "tpr": 0.4648
+        },
+        {
+          "fpr": 0.2541,
+          "tpr": 0.5705
+        },
+        {
+          "fpr": 0.3521,
+          "tpr": 0.6494
+        },
+        {
+          "fpr": 0.4575,
+          "tpr": 0.7212
+        },
+        {
+          "fpr": 0.5677,
+          "tpr": 0.792
+        },
+        {
+          "fpr": 0.6533,
+          "tpr": 0.842
+        },
+        {
+          "fpr": 0.7252,
+          "tpr": 0.8756
+        },
+        {
+          "fpr": 0.79,
+          "tpr": 0.902
+        },
+        {
+          "fpr": 0.8396,
+          "tpr": 0.9162
+        },
+        {
+          "fpr": 0.8842,
+          "tpr": 0.927
+        },
+        {
+          "fpr": 0.9146,
+          "tpr": 0.9318
+        },
+        {
+          "fpr": 0.9388,
+          "tpr": 0.9451
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ]
+    }
+  ],
+  "feature_importances": [
+    {
+      "feature": "NumOfNaN",
+      "label": "Missing Filing Fields",
+      "importance": 0.3067
+    },
+    {
+      "feature": "SOC_CODE",
+      "label": "Occupation Group (SOC)",
+      "importance": 0.1738
+    },
+    {
+      "feature": "EMPLOYER_REGION",
+      "label": "US Employer Region",
+      "importance": 0.1138
+    },
+    {
+      "feature": "CASE_SUBMITTED",
+      "label": "Submission Quarter",
+      "importance": 0.0998
+    },
+    {
+      "feature": "H-1B_DEPENDENT",
+      "label": "H-1B Dependent Employer",
+      "importance": 0.0867
+    },
+    {
+      "feature": "Annual_Wage",
+      "label": "Annual Wage Tier",
+      "importance": 0.069
+    },
+    {
+      "feature": "PERIOD_OF_EMPLOYMENT_LENGTH",
+      "label": "Employment Duration (Years)",
+      "importance": 0.0461
+    },
+    {
+      "feature": "FULL_TIME_POSITION",
+      "label": "Full-Time Position",
+      "importance": 0.0302
+    },
+    {
+      "feature": "Fortune",
+      "label": "Fortune 500 Employer",
+      "importance": 0.029
+    },
+    {
+      "feature": "AGENT_REPRESENTING_EMPLOYER",
+      "label": "Attorney / Agent Represented",
+      "importance": 0.0232
+    },
+    {
+      "feature": "TOTAL_WORKER_POSITIONS",
+      "label": "Worker Positions Tier",
+      "importance": 0.0213
+    },
+    {
+      "feature": "WILLFUL_VIOLATOR",
+      "label": "Willful Violator Flag",
+      "importance": 0.0002
+    }
+  ],
+  "logistic_scorer": {
+    "features": [
+      "CASE_SUBMITTED",
+      "SOC_CODE",
+      "FULL_TIME_POSITION",
+      "TOTAL_WORKER_POSITIONS",
+      "AGENT_REPRESENTING_EMPLOYER",
+      "H-1B_DEPENDENT",
+      "WILLFUL_VIOLATOR",
+      "NumOfNaN",
+      "PERIOD_OF_EMPLOYMENT_LENGTH",
+      "Annual_Wage",
+      "Fortune",
+      "EMPLOYER_REGION"
+    ],
+    "medians_or_modes": [
+      2.0,
+      15.0,
+      1.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      5.0,
+      3.0,
+      2.0,
+      0.0,
+      1.0
+    ],
+    "means": [
+      1.694896,
+      16.325102,
+      0.970947,
+      0.034186,
+      0.699593,
+      0.320937,
+      0.000581,
+      7.926012,
+      2.886355,
+      1.394393,
+      0.07118,
+      2.286026
+    ],
+    "scales": [
+      0.922961,
+      4.505819,
+      0.167955,
+      0.206643,
+      0.458435,
+      0.466837,
+      0.024098,
+      4.598003,
+      0.427839,
+      0.838922,
+      0.257125,
+      1.06685
+    ],
+    "coefficients": [
+      0.030879,
+      -0.09963,
+      0.167727,
+      -0.021315,
+      -0.708897,
+      0.338412,
+      -0.036039,
+      -0.86986,
+      0.165763,
+      0.181929,
+      0.236711,
+      1.7e-05
+    ],
+    "intercept": 1.254215
+  }
+}
